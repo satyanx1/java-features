@@ -1,0 +1,17 @@
+<project xmlns="http://maven.apache.org/SETTINGS/1.2.0">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.satyan.java</groupId>
+    <artifactId>java-features</artifactId>
+    <version>1.0.0</version>
+
+    <dependencies>
+        <!-- Source: https://mvnrepository.com/artifact/org.projectlombok/lombok -->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <version>1.18.42</version>
+            <scope>compile</scope>
+        </dependency>
+    </dependencies>
+</project>
